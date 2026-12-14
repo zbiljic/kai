@@ -138,8 +138,8 @@ github.com/yosida95/uritemplate/v3 v3.0.2 h1:Ed3Oyj9yrmi9087+NczuL5BwkIc4wvTb5zI
 github.com/yosida95/uritemplate/v3 v3.0.2/go.mod h1:ILOh0sOhIJR3+L/8afwt/kE++YT040gmv5BQTMR2HP4=
 github.com/zbiljic/gitexec v0.0.0-20261116170453-158a53b87913 h1:Khc+LGtx/8uLAkkeDPulFFFoDzYmf9ZkCSNqnRraCf0=
 github.com/zbiljic/gitexec v0.0.0-20261116170453-158a53b87913/go.mod h1:oLu5uAB8aTmjGWlSWECnwnmLZ8Vyrr6fCS9BwyYBBW0=
-github.com/zbiljic/vconfig-go v0.0.0-20261020105519-382dc84685e2 h1:x70vo4ZkBhmoWbxeWiAc1Qe4qUfko80UjDdV9V6ZIGk=
-github.com/zbiljic/vconfig-go v0.0.0-20261020105519-382dc84685e2/go.mod h1:01/QIV3Auw6eBzGE+a7YEm8RBRUArL97vaB28mY1MW0=
+github.com/zbiljic/vconfig-go v0.0.0-20261212150428-7673879cf8e3 h1:muRLjIOqVi8vB51oOCUdH7uF1TlzrbqtrEqY5t0A+n8=
+github.com/zbiljic/vconfig-go v0.0.0-20261212150428-7673879cf8e3/go.mod h1:01/QIV3Auw6eBzGE+a7YEm8RBRUArL97vaB28mY1MW0=
 go.opentelemetry.io/auto/sdk v1.2.1 h1:jXsnJ4Lmnqd11kwkBV2LgLoFMZKizbCi5fNZ/ipaZ64=
 go.opentelemetry.io/auto/sdk v1.2.1/go.mod h1:KRTj+aOaElaLi+wW1kO/DZRXwkF4C5xPbEe3ZiIhN7Y=
 go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc v0.61.0 h1:q4XOmH/0opmeuJtPsbFNivyl7bCt7yRBbeEm2sC/XtQ=
