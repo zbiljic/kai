@@ -16,7 +16,7 @@ require (
 	github.com/tidwall/gjson v1.21.3
 	github.com/zbiljic/gitexec v0.0.0-20261116170453-158a53b87913
 	github.com/zbiljic/vconfig-go v0.0.0-20261212150428-7673879cf8e3
-	golang.org/x/term v0.48.0
+	golang.org/x/term v0.49.0
 	google.golang.org/genai v1.80.0
 )
 
@@ -54,7 +54,7 @@ require (
 	golang.org/x/exp v0.0.0-20250103183323-7d7fa50e5329 // indirect
 	golang.org/x/net v0.62.0 // indirect
 	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260526163538-3dc84a4a5aaa // indirect
 	google.golang.org/grpc v1.83.2 // indirect
