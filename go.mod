@@ -17,7 +17,7 @@ require (
 	github.com/zbiljic/gitexec v0.0.0-20261116170453-158a53b87913
 	github.com/zbiljic/vconfig-go v0.0.0-20261212150428-7673879cf8e3
 	golang.org/x/term v0.49.0
-	google.golang.org/genai v1.80.0
+	google.golang.org/genai v1.83.0
 )
 
 require (
